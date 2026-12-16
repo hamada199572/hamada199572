@@ -4,7 +4,7 @@
 
 Based in Sharjah, UAE · Open to remote work
 
-I build Python scrapers and data pipelines that turn messy websites and APIs into clean, ready-to-use data — CSV, Excel, JSON, or SQLite. I have been learning Python and web scraping for over a year, and the projects below are my practical work. I am looking for my first client or a junior opportunity, and I am happy to start with a small paid test task so you can judge the quality before committing to anything bigger.
+I build Python scrapers and data pipelines that turn messy websites and APIs into clean, ready-to-use data — CSV, Excel, JSON, or SQLite. The projects below show my practical work. I am happy to start with a small paid test task so you can judge the quality before committing to anything bigger.
 
 ## What I can do for you
 
